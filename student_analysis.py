@@ -1,20 +1,19 @@
 
-students = {
-    "Ananya": 85,
-    "Rahul": 72,
-    "Priya": 93,
-    "Arjun": 65,
-    "Sneha": 89
-}
+students = {}
 
-# Calculate average marks
+n = int(input("How many students? "))
+
+for i in range(n):
+    name = input("Enter student name: ")
+    marks = int(input("Enter marks: "))
+    students[name] = marks
+
 average = sum(students.values()) / len(students)
 
-# Find the top performer
 top_student = max(students, key=students.get)
 
-print("STUDENT PERFORMANCE ANALYSIS")
-print("-----------------------------")
+print("\nSTUDENT PERFORMANCE REPORT")
+print("---------------------------")
 
 for name, marks in students.items():
     print(name, ":", marks)
